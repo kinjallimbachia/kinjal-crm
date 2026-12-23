@@ -1,0 +1,158 @@
+
+
+.customer-list {
+  margin-top: 35px;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+.customer-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.customer-list th,
+.customer-list td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.customer-list th {
+  background-color: #f8fafc;
+  color: #475569;
+}
+
+/* Main application layout */
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #1e293b;
+  color: white;
+  padding: 20px;
+}
+
+/* Sidebar heading */
+.sidebar h2 {
+  margin-top: 0;
+}
+
+/* Sidebar menu */
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.sidebar li:hover {
+  background-color: #334155;
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  padding: 30px;
+  background-color: #f1f5f9;
+}
+.main-content h2 {
+  padding-bottom: 10px;
+  font-size: 23px;
+   color: rgb(0, 0, 0);
+}
+
+/* Application header */
+.app-header {
+  background-color: #0f265d;
+  color: white;
+  padding: 40px 30px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 30px;
+   color: white;
+}
+
+
+.app-header p {
+  margin: 5px 5px 0;
+  color: #cbd5e1;
+  font-size: 16px;
+}
+
+
+/* Dashboard summary cards */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.card h2 {
+  color: #06080f;
+  font-size: 30px;
+}
+
+/* Add customer form */
+.customer-form {
+  margin-top: 30px;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.08);
+}
+
+.customer-form form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.customer-form input {
+  flex: 1;
+  min-width: 180px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.customer-form button {
+  padding: 12px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.customer-form button:hover {
+  background: #1d4ed8;
+}
+
+
