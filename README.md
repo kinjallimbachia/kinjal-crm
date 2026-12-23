@@ -42,3 +42,9 @@ A simple Customer Relationship Management (CRM) dashboard built with React.
 ## Purpose
 
 This project was created as a hands-on React learning and portfolio project.
+
+## Live Demo
+
+https://kinjal-crm.vercel.app/
+
+This project was created as a hands-on React learning and portfolio project.
